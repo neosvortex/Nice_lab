@@ -30,7 +30,7 @@ Certaines fonctionnalités peuvent être incomplètes ou nécessiter des amélio
 
 ## Accéder au projet
 
-**Code source :** [Lien vers le dépôt 001-ATOM]
+**Code source :** [Lien vers le dépôt 001-ATOM](https://github.com/neosvortex/001-ATOM)
 
 **Documentation :** disponible dans le dépôt individuel du projet.
 
