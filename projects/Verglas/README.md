@@ -30,7 +30,7 @@ Certaines fonctionnalités peuvent présenter des limitations ou nécessiter des
 
 ## Accéder au projet
 
-**Code source :** [Lien vers le dépôt VERGLAS]
+**Code source :** [[Lien vers le dépôt VERGLAS](https://github.com/neosvortex/Verglas)]
 
 **Documentation :** disponible dans le dépôt individuel du projet.
 
